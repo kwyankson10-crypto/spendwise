@@ -1,5 +1,9 @@
 # SpendWise — expense tracker
 
+<img src="docs/flyer.png" alt="spendwise flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/spendwise/releases/latest)**
+
 Personal income & expense tracker with an emerald/forest identity.
 
 ## Features
